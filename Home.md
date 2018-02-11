@@ -18,7 +18,9 @@ The README shows a simple example but the real power comes from these steps.
 Fully functioning it will do insert, repeat, find, delete and whatever else I remember.
 Both as line commands i999 and block commands (dd for block delete) as follows:
 
-======== ====5====1====5====2====5====3====5====4====5====5====5====6====5====7====5====8====5====9====5====1=== -------- -------------------------------------------------------- 2 lines excluded ----------------------------- 00000003 Cucumber
+======== ====5====1====5====2====5====3====5====4====5====5====5====6====5====7====5====8
+-------- -------------------------------------------------------- 2 lines excluded ------
+00000003 Cucumber
 i999---- -------------------------------------------------------- 3 lines excluded ----------------------------- 00000007 Cucumber
 dd000008 Cucumber
 dd------ -------------------------------------------------------- 1 lines excluded ----------------------------- 00000010 Cucumber
