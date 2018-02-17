@@ -15,4 +15,4 @@ The README shows a simple example but the real power comes from these steps.
 
 ## I know how fast and powerful this is as I used it for decades and sorely missed it.
 
-Fully functioning it will do insert, repeat, find, delete, select (include) as documented.
+Fully functioning it will do insert, repeat, find, delete, select (include) among other things.
